@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepak Tripathi | DevOps Engineer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            overflow: hidden;
+            color: white;
+            background: linear-gradient(
+                to bottom,
+                #19124c,
+                #8b3b83,
+                #ef7460,
+                #ffc46a,
+                #ffe7a5
+            );
+        }
+
+        .sun {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(#fffbd1, #ffbf36);
+            border-radius: 50%;
+            left: 50%;
+            top: 35%;
+            transform: translate(-50%, -50%);
+            box-shadow: 0 0 100px #ffcc70;
+            animation: sunrise 4s ease-out;
+        }
+
+        @keyframes sunrise {
+            from {
+                top: 85%;
+                opacity: 0;
+            }
+
+            to {
+                top: 35%;
+                opacity: 1;
+            }
+        }
+
+        .mountains {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 65%;
+        }
+
+        .content {
+            position: relative;
+            z-index: 2;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            text-shadow: 2px 3px 10px #301632;
+        }
+
+        h1 {
+            font-size: clamp(38px, 8vw, 85px);
+            font-weight: 900;
+            margin: 20px 0;
+        }
+
+        h2 {
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .skills {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .badge {
+            margin-top: 30px;
+            padding: 15px 25px;
+            border: 1px solid white;
+            border-radius: 30px;
+            background: rgba(255,255,255,0.15);
+        }
+
+        footer {
+            position: absolute;
+            bottom: 25px;
+            width: 100%;
+            text-align: center;
+            z-index: 3;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="sun"></div>
+
+    <svg class="mountains"
+         viewBox="0 0 600 340"
+         preserveAspectRatio="none">
+
+        <path d="M0 215 L100 135 L180 220
+                 L270 175 L360 230 L490 140
+                 L600 215 V340 H0Z"
+              fill="#54315c"/>
+
+        <path d="M0 265 L115 200 L220 265
+                 L350 195 L450 265 L550 210
+                 L600 240 V340 H0Z"
+              fill="#252343"/>
+
+        <path d="M0 290 Q150 255 300 290
+                 T600 285 V340 H0Z"
+              fill="#151b32"/>
+
+    </svg>
+
+    <div class="content">
+
+        <p>WELCOME TO MY WORLD</p>
+
+        <h1>Deepak Tripathi</h1>
+
+        <h2>Aspiring DevOps Engineer</h2>
+
+        <div class="skills">
+            AWS | Jenkins | Docker |
+            Kubernetes | Terraform
+        </div>
+
+        <div class="badge">
+            Automated CI/CD Deployment
+        </div>
+
+    </div>
+
+    <footer>
+        Every sunrise brings a new opportunity.
+    </footer>
+
+</body>
+</html>
